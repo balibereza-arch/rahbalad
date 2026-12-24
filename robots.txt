@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://balibereza-arch.github.io/rahbalad/sitemap.xml
